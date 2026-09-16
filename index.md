@@ -16,15 +16,10 @@ https://www.sc.fsu.edu/graduate/application) for the Graduate program at Departm
 - Team Cascadia has won the prestiges [2025 Gordon Bell Award](https://www.acm.org/media-center/2025/november/gordon-bell-prize-2025)
 
 # Opportunities
-I am currently seeking a motivated and dedicated PhD student to begin in Fall 2026 in the Computational Science program. Interested applicants are encouraged to apply through the program’s application [portal](
+I am currently seeking a motivated and dedicated PhD student to begin in Fall 2027 in the Computational Science program. Interested applicants are encouraged to apply through the program’s application [portal](
 https://www.sc.fsu.edu/graduate/application).
 
-I am particularly looking for students with a strong background in high-performance computing and strong programming skills. Experience in the design and implementation of parallel algorithms for hardware accelerators (e.g., GPUs) would be a significant advantage.  In addition to submitting a formal application, interested students are welcome to email me directly with:
-* A CV
-* List of courses taken
-* A brief statement describing their experience in HPC
-* A summary of relevant projects and any publications (if available, though not required)
- 
+Please see the job posting for [Fall 2027](job_posting-fall-2027.pdf) 
 
 # Research
 My research is focused on developing scalable algorithms for the numerical solution of partial differential equations (PDEs) on modern supercomputers. Examples of systems I have worked on include the Einstein field equations for gravitational wave propagation, the electron Boltzmann transport equation, low-temperature plasma flows, and moving interface transport problems. My interests are in developing state-of-the-art methods that synthesize numerical and parallel algorithms, high-performance computing (HPC), and their integration with scientific machine learning methods. 
