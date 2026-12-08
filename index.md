@@ -1,25 +1,49 @@
-<img src="figs/Milinda_Fernando-WebRes.jpg" alt="drawing" width="200"/>
+---
+layout: default
+---
 
-# Contact Info
-**E-mail**: wsf26 (at) fsu.edu <br/>
-**Office**: 
-Dirac Science Library 475,
-Department of Scientific Computing, Florida State University<br/>
+<div class="hero" markdown="1">
+<img src="figs/Milinda_Fernando-WebRes.jpg" alt="Milinda Fernando">
+<div markdown="1">
 
-You can find my CV (last updated Dec. 2025) [here](CV_Fernando.pdf), link to my Google Scholar [profile](https://scholar.google.com/citations?user=PPKkq2cAAAAJ&hl=en) 
+# Milinda Fernando
+{: .name}
+
+<p class="role">Assistant Professor, Department of Scientific Computing, Florida State University</p>
+
+**E-mail**: wsf26 (at) fsu.edu<br/>
+**Office**: Dirac Science Library 475
+
+<div class="links">
+<a href="CV_Fernando.pdf">CV (Dec. 2025)</a>
+<a href="https://scholar.google.com/citations?user=PPKkq2cAAAAJ&hl=en">Google Scholar</a>
+</div>
+</div>
+</div>
+
+<a class="banner" href="#opportunities">
+<span class="pill">Now recruiting</span>
+<span><strong>PhD position open for Fall 2027</strong> — Computational Science, Florida State University. Learn more and apply &rarr;</span>
+</a>
 
 # News
-- I am looking for motivated PhD students, [see Opportunities](#-opportunities), and directly [apply](
+- I am looking for motivated PhD students, [see Opportunities](#opportunities), and directly [apply](
 https://www.sc.fsu.edu/graduate/application) for the Graduate program at Department of Scientific Computing at FSU
 - I will be joining the Department of Scientific Computing at Florida State University as an Assistant Professor in Fall 2026. 
 - I will be presenting [my work](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=87056) at SIAM PP'26 in Berlin.
 - Team Cascadia has won the prestiges [2025 Gordon Bell Award](https://www.acm.org/media-center/2025/november/gordon-bell-prize-2025)
 
 # Opportunities
-I am currently seeking a motivated and dedicated PhD student to begin in Fall 2027 in the Computational Science program. Interested applicants are encouraged to apply through the program’s application [portal](
-https://www.sc.fsu.edu/graduate/application).
+<div class="callout" markdown="1">
+<span class="pill">Open position</span>
 
-Please see the job posting for [Fall 2027](job_posting-fall-2027.pdf) 
+**PhD student, starting Fall 2027** (Computational Science program). I am seeking a motivated and dedicated students. Interested applicants are encouraged to apply through the program's application [portal](https://www.sc.fsu.edu/graduate/application).
+
+<div class="links cta">
+<a href="job_posting-fall-2027.pdf">Read the job posting (PDF)</a>
+<a href="https://www.sc.fsu.edu/graduate/application">Apply now</a>
+</div>
+</div>
 
 # Research
 My research is focused on developing scalable algorithms for the numerical solution of partial differential equations (PDEs) on modern supercomputers. Examples of systems I have worked on include the Einstein field equations for gravitational wave propagation, the electron Boltzmann transport equation, low-temperature plasma flows, and moving interface transport problems. My interests are in developing state-of-the-art methods that synthesize numerical and parallel algorithms, high-performance computing (HPC), and their integration with scientific machine learning methods. 
