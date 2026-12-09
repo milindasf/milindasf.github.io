@@ -15,7 +15,7 @@ layout: default
 **Office**: Dirac Science Library 475
 
 <div class="links">
-<a href="CV_Fernando.pdf">CV (Dec. 2025)</a>
+<a href="CV_Fernando.pdf">CV (Dec. 2026)</a>
 <a href="https://scholar.google.com/citations?user=PPKkq2cAAAAJ&hl=en">Google Scholar</a>
 </div>
 </div>
